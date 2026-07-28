@@ -1,19 +1,7 @@
-#include <stdio.h>
+void mult2(long, long);
 
-void multi_score(long, long, long *);
-
-int main()
+void mult_score(long a, long b, long * dest)
 {
-	long d;
-	multi_score(2, 3, &d);
-
-	printf( "Multi Score 2 * 3 = %ld\n", d );
-
-	return 0;
-}
-
-long mult2(long a, long b)
-{
-	long s = a * b;
-	return s;
+	long t = mult2(a, b);
+	*dest = t;
 }
