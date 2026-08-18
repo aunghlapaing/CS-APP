@@ -4,7 +4,7 @@ long data_movement( long *x, long c )
 {
 	long b = *x;
 	*x = c;
-	return b;
+	return c;
 
 }
 
