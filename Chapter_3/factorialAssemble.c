@@ -1,21 +1,21 @@
 #include <stdio.h>
 
-int factorial(int x)
+long factorial(long x)
 {
 
-	int result = 1;
+	long result = 1;
 	do{
 		result *= x;
-		x -= 1;
+		x = x - 1;
 	}while( x > 1 );
 	return result;
 }
 
 int main()
 {
-	int n = 14;
-	int result = factorial(n);
-	printf( "Factorial Value: %d\n" + result );
+	long n = 14;
+	long result = factorial(n);
+	printf( "Factorial Value: %ld\n", result );
 
 	return 0;
 }
