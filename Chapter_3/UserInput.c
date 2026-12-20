@@ -15,6 +15,9 @@ void clear_std(void)
 void print_funct( int age, char firstName[], int elements_size )
 {
 
+	// testing array output without loop
+	printf( "First Name without loop: %x\n", firstName );
+	
 	printf( "First Name: " );
 	for( int i = 0; i < elements_size; i++ )
 	{
